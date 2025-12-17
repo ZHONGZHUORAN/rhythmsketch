@@ -1,0 +1,5 @@
+{
+  "name": "Rhythm Sketch",
+  "description": "A minimalist, hand-drawn style drum learning application. Play drums using your keyboard, practice rhythms with a sequencer, and generate new beats using AI.",
+  "requestFramePermissions": []
+}
